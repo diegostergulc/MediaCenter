@@ -1,0 +1,9 @@
+.\obj\gallery.o: Gallery.c
+.\obj\gallery.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\obj\gallery.o: GLCD.h
+.\obj\gallery.o: Gallery.h
+.\obj\gallery.o: photo1.c
+.\obj\gallery.o: photo2.c
+.\obj\gallery.o: photo4.c
+.\obj\gallery.o: photo5.c
+.\obj\gallery.o: photo6.c
